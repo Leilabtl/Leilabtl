@@ -11,10 +11,12 @@ I build small AI tools to understand what the technology can do, where it fails,
 | Project | What it is | Built with |
 |---|---|---|
 | [UniReach AI](https://github.com/Leilabtl/unireach-ai) | Hackathon-winning prototype for international student recruitment (team project; I was architect and implementer) | Next.js, FastAPI, AutoGen |
-| [HR Compass](https://github.com/Leilabtl/AI_ATS_Project) | Screens CVs in two steps, explains each score and flags possible bias | Python, Streamlit, OpenAI API |
+| [HR Compass](https://github.com/Leilabtl/hr-compass) | Ranks CVs against a job description, explains each score and flags possible bias | Python, Streamlit, OpenAI API |
 | [Excel RAG](https://github.com/Leilabtl/excel-rag-groq) | Answers questions about the contents of an Excel file | FastAPI, LangChain, FAISS, Groq, React |
 | [Suomi Radar](https://github.com/Leilabtl/finland-flight-radar) | Shows live flights over Finland on a map | JavaScript, Node.js, Leaflet |
-| [Gym Logger](https://github.com/Leilabtl/gym_program) | Workout tracker for mobile phones | Next.js, TypeScript, Firebase |
+| [Gym Logger](https://github.com/Leilabtl/gym-logger) | Workout tracker for mobile phones | Next.js, TypeScript, Firebase |
+| [VoiceFlow Translator](https://github.com/Leilabtl/VoiceFlow-Translator) | Translates speech, text and pictures between four languages ([live demo](https://leilabtl.github.io/VoiceFlow-Translator/)) | JavaScript, Web Speech API, Tesseract.js |
+| [Atmosphere](https://github.com/Leilabtl/Atmosphere-Weather-App) | Weather and a 5-day forecast for any city ([live demo](https://leilabtl.github.io/Atmosphere-Weather-App/)) | JavaScript, Open-Meteo |
 
 ## Research
 
